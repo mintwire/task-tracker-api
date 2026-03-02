@@ -795,3 +795,5 @@ For issues or questions, please create an issue in the GitHub repository.
 **Version**: 1.0.0
 
 **Status**: Production Ready ✅
+
+Submission note: Initial public submission prepared on 2026-03-02.
